@@ -1,0 +1,1112 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>COASTCRAFT — Tsim Bei Tsui Eco-Digital Twin</title>
+    <meta
+      name="description"
+      content="CoastCraft is a prototype for lawful, onshore eco-tourism at Tsim Bei Tsui and Sha Kiu, Deep Bay: three Year-1 workshops, a verified digital twin log and a transparent fund split."
+    />
+    <meta property="og:title" content="COASTCRAFT — Tsim Bei Tsui Eco-Digital Twin" />
+    <meta
+      property="og:description"
+      content="EcoTourism → Philanthropy Tourism → Ownership Revitalisation. Your Story Created Here is Your Relationship To This Place."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="assets/img/deep-bay-oyster-rafts.webp" />
+    <meta name="theme-color" content="#035b8f" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230288D1'/%3E%3Ccircle cx='32' cy='27' r='13' fill='%23FFB300'/%3E%3Cpath d='M0 44c8-6 14-6 22 0s14 6 22 0 12-6 20-1v21H0z' fill='%2300A8B5'/%3E%3C/svg%3E"
+    />
+
+    <link rel="preconnect" href="https://api.fontshare.com" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://api.fontshare.com/v2/css?f[]=clash-display@500,600,700&display=swap" rel="stylesheet" />
+    <link href="https://api.fontshare.com/v2/css?f[]=general-sans@400,500,600,700&display=swap" rel="stylesheet" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Kaushan+Script&family=Playfair+Display:ital,wght@1,500&display=swap"
+      rel="stylesheet"
+    />
+    <link href="https://unpkg.com/maplibre-gl@5.24.1/dist/maplibre-gl.css" rel="stylesheet" />
+    <link rel="stylesheet" href="assets/css/base.css" />
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <script>
+      document.documentElement.classList.add('js');
+    </script>
+  </head>
+
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header" id="site-header">
+      <div class="container site-header__inner">
+        <a class="wordmark" href="#top" aria-label="CoastCraft home">
+          <span class="wordmark__dot" aria-hidden="true"></span>COASTCRAFT
+        </a>
+        <button class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+          <i data-lucide="menu" aria-hidden="true"></i>
+        </button>
+        <nav class="nav" id="site-nav" aria-label="Primary">
+          <a href="#map">Map</a>
+          <a href="#journey">Journey</a>
+          <a href="#workshops">Workshops</a>
+          <a href="#proof">Proof</a>
+          <a href="#stories">Stories</a>
+          <a href="#gstc">GSTC</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <!-- 1. HERO -->
+      <section class="hero" id="top">
+        <div class="container hero__grid">
+          <div class="hero__copy">
+            <p class="hero__badge">
+              <i data-lucide="sun" aria-hidden="true"></i>
+              EMAHK Sustainable Tourism for Tomorrow — Tsim Bei Tsui Challenge
+            </p>
+            <p class="hero__place">Deep Bay, Hong Kong</p>
+            <h1>
+              <span class="hero__brand">CoastCraft</span>
+              <span class="sr-only"> — </span>
+              <span class="hero__title">Tsim Bei Tsui Eco-Digital Twin</span>
+            </h1>
+            <ul class="progression" role="list" aria-label="Project progression">
+              <li><span>EcoTourism</span><i data-lucide="arrow-right" aria-hidden="true"></i></li>
+              <li><span>Philanthropy Tourism</span><i data-lucide="arrow-right" aria-hidden="true"></i></li>
+              <li><span>Ownership Revitalisation</span></li>
+            </ul>
+            <p class="slogan">Your Story Created Here is Your Relationship To This Place</p>
+            <div class="hero__cta">
+              <a class="btn btn--gold" href="#map"><i data-lucide="map" aria-hidden="true"></i>Explore Interactive Coastal Map</a>
+              <a class="btn btn--ghost" href="#workshops">View Year-1 Workshops</a>
+            </div>
+          </div>
+
+          <div class="collage">
+            <div class="sun" aria-hidden="true"></div>
+            <figure class="arch arch--a">
+              <img
+                src="assets/img/sha-kiu-boats.webp"
+                alt="Working boats resting on the Sha Kiu shore at low tide under a clear blue sky"
+                width="900"
+                height="1200"
+                decoding="async"
+              />
+            </figure>
+            <figure class="arch arch--b">
+              <img
+                src="assets/img/deep-bay-oyster-rafts.webp"
+                alt="Oyster rafts on the Deep Bay mudflat with the Shenzhen skyline across the water"
+                width="900"
+                height="1200"
+                fetchpriority="high"
+                decoding="async"
+              />
+            </figure>
+            <figure class="arch arch--c">
+              <img
+                src="assets/img/mangrove-channel.webp"
+                alt="A tidal channel winding between bright green mangroves near Tsim Bei Tsui"
+                width="900"
+                height="1200"
+                decoding="async"
+              />
+            </figure>
+            <div class="sticker">
+              <svg viewBox="0 0 100 100" aria-hidden="true">
+                <polygon
+                  fill="#FFB300"
+                  points="50.00,0.00 54.93,6.28 61.13,1.25 64.53,8.47 71.69,4.95 73.41,12.74 81.17,10.91 81.11,18.89 89.09,18.83 87.26,26.59 95.05,28.31 91.53,35.47 98.75,38.87 93.72,45.07 100.00,50.00 93.72,54.93 98.75,61.13 91.53,64.53 95.05,71.69 87.26,73.41 89.09,81.17 81.11,81.11 81.17,89.09 73.41,87.26 71.69,95.05 64.53,91.53 61.13,98.75 54.93,93.72 50.00,100.00 45.07,93.72 38.87,98.75 35.47,91.53 28.31,95.05 26.59,87.26 18.83,89.09 18.89,81.11 10.91,81.17 12.74,73.41 4.95,71.69 8.47,64.53 1.25,61.13 6.28,54.93 0.00,50.00 6.28,45.07 1.25,38.87 8.47,35.47 4.95,28.31 12.74,26.59 10.91,18.83 18.89,18.89 18.83,10.91 26.59,12.74 28.31,4.95 35.47,8.47 38.87,1.25 45.07,6.28"
+                />
+              </svg>
+              <p>Year 1<strong>100%</strong>Onshore</p>
+            </div>
+            <p class="collage__credit">Field photos · Deep Bay, November 2026</p>
+          </div>
+        </div>
+
+        <svg class="hero__wave" viewBox="0 0 1440 150" preserveAspectRatio="none" aria-hidden="true">
+          <path
+            fill="#FFFFFF"
+            fill-opacity="0.35"
+            d="M0 70c120-44 240-44 360-8s240 60 360 30 240-78 360-66 240 60 360 44v80H0z"
+          />
+          <path
+            fill="#F2FAFC"
+            d="M0 96c120-34 240-34 360-6s240 48 360 24 240-62 360-52 240 50 360 36v52H0z"
+          />
+        </svg>
+      </section>
+
+      <!-- Highlights -->
+      <section class="highlights" aria-label="Site facts">
+        <div class="container">
+          <dl class="highlights__grid">
+            <div class="highlight">
+              <dt class="sr-only">Deep Bay coastline</dt>
+              <dd class="highlight__num"><span data-count="10.7" data-decimals="1">10.7</span><small>km</small></dd>
+              <dd class="highlight__label">Deep Bay coastline shaped by wetlands and oyster farming</dd>
+              <dd class="highlight__src">Source: EMAHK challenge briefing</dd>
+            </div>
+            <div class="highlight">
+              <dt class="sr-only">Proposed Coastal Protection Park area</dt>
+              <dd class="highlight__num">~<span data-count="2370" data-format="comma">2,370</span><small>ha</small></dd>
+              <dd class="highlight__label">Proposed Coastal Protection Park, land and sea</dd>
+              <dd class="highlight__src">Source: AFCD</dd>
+            </div>
+            <div class="highlight">
+              <dt class="sr-only">Proposed management zones</dt>
+              <dd class="highlight__num"><span data-count="3">3</span></dd>
+              <dd class="highlight__label">Proposed management zones: biodiversity, oyster heritage, eco-learning</dd>
+              <dd class="highlight__src">Source: AFCD</dd>
+            </div>
+            <div class="highlight">
+              <dt class="sr-only">Oyster cultivation cycle</dt>
+              <dd class="highlight__num">3–5<small>yrs</small></dd>
+              <dd class="highlight__label">Natural growing cycle of a Hong Kong Oyster</dd>
+              <dd class="highlight__src">Source: Sha Kiu field interview</dd>
+            </div>
+          </dl>
+        </div>
+      </section>
+
+      <!-- About -->
+      <section class="section section--tight" id="about">
+        <div class="container about__grid">
+          <div class="about__media reveal">
+            <figure class="photo-main">
+              <img
+                src="assets/img/tidal-flat-shore.webp"
+                alt="Sunlit tidal flat and mangrove shoreline at Deep Bay with hills in the distance"
+                width="900"
+                height="1200"
+                loading="lazy"
+                decoding="async"
+              />
+            </figure>
+            <figure class="photo-round">
+              <img
+                src="assets/img/oyster-shell-string.webp"
+                alt="A string of cleaned oyster shells held up on the shore"
+                width="750"
+                height="1000"
+                loading="lazy"
+                decoding="async"
+              />
+            </figure>
+          </div>
+          <div class="about__copy">
+            <p class="eyebrow">What CoastCraft is</p>
+            <h2 class="h2">A visit you can prove did some good</h2>
+            <p>
+              An operating management company handles administration and compliance. Guests join one of three Year-1
+              workshops that stay 100% onshore and lawful. Each visit becomes a digital twin record: drafted by AI,
+              then signed off by both an academic and a villager. Fees are split transparently, and conservation money
+              is released only after Effective Altruism (EA) style verification.
+            </p>
+            <ol class="stages" role="list">
+              <li class="stage">
+                <div>
+                  <h3>EcoTourism</h3>
+                  <p>Come in a small group, stay on shore, learn how Deep Bay works.</p>
+                </div>
+              </li>
+              <li class="stage">
+                <div>
+                  <h3>Philanthropy Tourism</h3>
+                  <p>Part of every seat funds conservation batches that are verified before any payout.</p>
+                </div>
+              </li>
+              <li class="stage">
+                <div>
+                  <h3>Ownership Revitalisation</h3>
+                  <p>Your signed story stays in the log and gives you a reason to return each season.</p>
+                </div>
+              </li>
+            </ol>
+            <p class="note">
+              <i data-lucide="info" aria-hidden="true"></i>
+              <span
+                >"Ownership" here means psychological stewardship, a felt responsibility for Tsim Bei Tsui and Deep Bay.
+                It is not legal ownership of land.</span
+              >
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. MAP -->
+      <section class="section section--map" id="map">
+        <div class="container">
+          <header class="section-head">
+            <p class="eyebrow">Where it happens</p>
+            <h2>Interactive <span class="nowrap">Eco-Digital</span> Twin Map</h2>
+            <p class="lede">
+              Deep Bay from the Sha Kiu pilot to the Tsim Bei Tsui footpath. Switch the three zones on and off, then
+              choose a pin to see the workshop that runs there.
+            </p>
+            <span class="tag tag--demo">Website Concept Demo</span>
+          </header>
+
+          <div class="map-layout">
+            <div class="map-frame reveal">
+              <div id="twin-map" aria-label="Map of Deep Bay showing CoastCraft zones and workshop pins"></div>
+              <p class="map-fallback" id="map-fallback" hidden>
+                The base map could not load. Zone descriptions and workshop details are still available in the panel.
+              </p>
+
+              <aside class="twin-log" aria-labelledby="twin-log-title">
+                <div class="twin-log__head">
+                  <h3 id="twin-log-title"><span class="live-dot" aria-hidden="true"></span>Live Digital Twin Log</h3>
+                  <span class="tag tag--demo">[Prototype Demo Data]</span>
+                </div>
+                <dl>
+                  <div>
+                    <dt>Verified Shell Batches</dt>
+                    <dd><span id="log-kg" data-count="184">184</span> <small>kg</small></dd>
+                  </div>
+                  <div>
+                    <dt>Grid-Blurred Sightings <small>no exact GPS stored</small></dt>
+                    <dd><span id="log-sightings" data-count="27">27</span></dd>
+                  </div>
+                  <div>
+                    <dt>Villager &amp; Academic Sign-Off <small>logs signed by both</small></dt>
+                    <dd><span id="log-signed">9</span> <small>of <span id="log-total">12</span></small></dd>
+                  </div>
+                </dl>
+                <p class="twin-log__ticker" id="log-ticker" aria-live="off"></p>
+              </aside>
+            </div>
+
+            <div class="map-panel">
+              <fieldset class="panel-card">
+                <legend>Zones</legend>
+                <label class="zone-toggle">
+                  <span class="zone-swatch zone-swatch--z1" aria-hidden="true"></span>
+                  <span>
+                    <strong>Zone 1 · Biodiversity Core (No-Entry)</strong>
+                    <small>Mudflats and mangroves. Black-faced Spoonbill feeding ground and horseshoe crab nursery. Restricted.</small>
+                  </span>
+                  <span class="switch"><input type="checkbox" data-zone="z1" checked /><span></span></span>
+                </label>
+                <label class="zone-toggle">
+                  <span class="zone-swatch zone-swatch--z2" aria-hidden="true"></span>
+                  <span>
+                    <strong>Zone 2 · Sha Kiu Pilot (Oyster Heritage)</strong>
+                    <small>Chan Cheung Kee drying shed and onshore shell-sorting station.</small>
+                  </span>
+                  <span class="switch"><input type="checkbox" data-zone="z2" checked /><span></span></span>
+                </label>
+                <label class="zone-toggle">
+                  <span class="zone-swatch zone-swatch--z3" aria-hidden="true"></span>
+                  <span>
+                    <strong>Zone 3 · Eco-Learning Footpath</strong>
+                    <small>Designated path and viewpoints along the Deep Bay Road shoreline.</small>
+                  </span>
+                  <span class="switch"><input type="checkbox" data-zone="z3" checked /><span></span></span>
+                </label>
+              </fieldset>
+
+              <div class="panel-card">
+                <h3>Workshop pins</h3>
+                <div class="pin-list" id="pin-list"></div>
+                <div class="pin-detail" id="pin-detail" aria-live="polite">
+                  <p class="pin-detail__empty">
+                    <i data-lucide="map-pin" aria-hidden="true"></i>Choose a pin to see what happens there.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <p class="map-note">
+            Zone outlines are indicative and drawn from OpenStreetMap features: mapped tidal flats and mangroves (Zone
+            1), a circle around Sha Kiu Tsuen (Zone 2), and the existing Deep Bay Road shoreline and footpath (Zone 3).
+            They are not statutory boundaries or the proposed Coastal Protection Park boundary, and pin positions are
+            approximate. Map data ©
+            <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer"
+              >OpenStreetMap contributors</a
+            >; tiles by
+            <a href="https://openfreemap.org" target="_blank" rel="noopener noreferrer">OpenFreeMap</a>.
+          </p>
+        </div>
+      </section>
+
+      <!-- 3. JOURNEY -->
+      <section class="section section--journey" id="journey">
+        <div class="container">
+          <header class="section-head">
+            <p class="eyebrow">Your itinerary</p>
+            <h2><span class="nowrap">5-Step</span> Verified Impact Journey</h2>
+            <p class="lede">From booking a seat to coming back next season, every step leaves a record someone else has checked.</p>
+          </header>
+
+          <ol class="route" role="list">
+            <li class="step reveal">
+              <span class="step__num" aria-hidden="true">1</span>
+              <div class="step__card">
+                <i data-lucide="ticket" aria-hidden="true"></i>
+                <h3>Book Onshore Workshop</h3>
+                <p>Reserve a seat in a small group. Your fee is split by contract before you arrive.</p>
+              </div>
+            </li>
+            <li class="step reveal" style="--d: 80ms">
+              <span class="step__num" aria-hidden="true">2</span>
+              <div class="step__card">
+                <i data-lucide="binoculars" aria-hidden="true"></i>
+                <h3>Act &amp; Observe Safely</h3>
+                <p>Sort shells, hear the oyster story, log species from the footpath. Feet stay on shore.</p>
+              </div>
+            </li>
+            <li class="step reveal" style="--d: 160ms">
+              <span class="step__num" aria-hidden="true">3</span>
+              <div class="step__card">
+                <i data-lucide="clipboard-check" aria-hidden="true"></i>
+                <h3>AI Draft + Academic &amp; Villager Sign-Off</h3>
+                <p>AI drafts the record. An academic checks the ecology and a villager checks the story. Either can refuse it.</p>
+              </div>
+            </li>
+            <li class="step reveal" style="--d: 240ms">
+              <span class="step__num" aria-hidden="true">4</span>
+              <div class="step__card">
+                <i data-lucide="hand-coins" aria-hidden="true"></i>
+                <h3>Verified EA Fund Split</h3>
+                <p>Conservation funds are released against verified batches. Evidence first, payout second.</p>
+              </div>
+            </li>
+            <li class="step reveal" style="--d: 320ms">
+              <span class="step__num" aria-hidden="true">5</span>
+              <div class="step__card">
+                <i data-lucide="refresh-cw" aria-hidden="true"></i>
+                <h3>Digital Twin Log &amp; Seasonal Return</h3>
+                <p>Your signed record joins the digital twin. Return next season to add the next chapter.</p>
+              </div>
+            </li>
+          </ol>
+
+          <div class="rule reveal">
+            <i data-lucide="shield-check" aria-hidden="true"></i>
+            <div>
+              <h3>Governance rule</h3>
+              <p>AI drafts only. Villagers and academics hold the final veto. Unverified social posts never auto-publish.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. WORKSHOPS -->
+      <section class="section" id="workshops">
+        <div class="container">
+          <header class="section-head">
+            <p class="eyebrow">Pick your morning</p>
+            <h2>Three Lawful <span class="nowrap">Year-1</span> Onshore Workshops</h2>
+            <p class="lede">
+              Everything in Year 1 happens on land and inside today's rules. No boats, no cooking at the shed, no
+              stepping onto the mudflat.
+            </p>
+          </header>
+
+          <div class="workshops">
+            <article class="ws-card reveal">
+              <div class="ws-card__photo">
+                <img
+                  src="assets/img/drying-racks.webp"
+                  alt="Oysters sun-drying on mesh racks at the Sha Kiu shed"
+                  width="750"
+                  height="1000"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <span class="ws-card__no" aria-hidden="true">1</span>
+              </div>
+              <div class="ws-card__body">
+                <div class="tags">
+                  <span class="tag tag--season">Winter peak Nov–Feb</span>
+                  <span class="tag tag--season">Heritage talks year-round</span>
+                </div>
+                <h3>Onshore Oyster Morning</h3>
+                <p class="ws-card__desc">
+                  Meet a Sha Kiu oyster family at the drying shed and follow a Hong Kong Oyster through its 3–5 year
+                  natural growing cycle.
+                </p>
+                <ul class="ws-list ws-list--yes" role="list">
+                  <li><i data-lucide="check" aria-hidden="true"></i>Heritage talk on natural, unfed oyster cultivation</li>
+                  <li><i data-lucide="check" aria-hidden="true"></i>See Golden Oysters and Dried Oysters on the sun racks</li>
+                  <li><i data-lucide="check" aria-hidden="true"></i>Take home compliant pre-packaged oyster products</li>
+                </ul>
+                <ul class="ws-list ws-list--no" role="list">
+                  <li class="ws-list__title">Strictly</li>
+                  <li><i data-lucide="ban" aria-hidden="true"></i>No boats</li>
+                  <li><i data-lucide="ban" aria-hidden="true"></i>No on-site cooking</li>
+                </ul>
+                <button class="btn btn--ocean btn--block" data-book="oyster">Try the mock booking</button>
+              </div>
+            </article>
+
+            <article class="ws-card reveal" style="--d: 100ms">
+              <div class="ws-card__photo">
+                <img
+                  src="assets/img/shell-pile-shed.webp"
+                  alt="A pile of discarded oyster shells drying in dappled sunlight on shore"
+                  width="750"
+                  height="1000"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <span class="ws-card__no" aria-hidden="true">2</span>
+              </div>
+              <div class="ws-card__body">
+                <div class="tags">
+                  <span class="tag tag--season">Year-round</span>
+                  <span class="tag tag--season">Off-season income</span>
+                </div>
+                <h3>Oyster Shell Circularity</h3>
+                <p class="ws-card__desc">
+                  Turn shell waste into habitat material. Each batch you prepare is weighed, logged and verified before
+                  it leaves the shore.
+                </p>
+                <ul class="ws-list ws-list--yes" role="list">
+                  <li><i data-lucide="check" aria-hidden="true"></i>Onshore shell sorting with your host</li>
+                  <li><i data-lucide="check" aria-hidden="true"></i>Sun-drying and rain-washing until shells are clean</li>
+                  <li><i data-lucide="check" aria-hidden="true"></i>Batches destined for TNC oyster reefs and Wetland Park filtration</li>
+                </ul>
+                <ul class="ws-list ws-list--no" role="list">
+                  <li class="ws-list__title">Strictly</li>
+                  <li><i data-lucide="ban" aria-hidden="true"></i>No sea dumping</li>
+                </ul>
+                <button class="btn btn--ocean btn--block" data-book="shell">Try the mock booking</button>
+              </div>
+            </article>
+
+            <article class="ws-card reveal" style="--d: 200ms">
+              <div class="ws-card__photo">
+                <img
+                  src="assets/img/mudflat-crab.webp"
+                  alt="A crab on the sand photographed from the shore at Deep Bay"
+                  width="1000"
+                  height="750"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <span class="ws-card__no" aria-hidden="true">3</span>
+              </div>
+              <div class="ws-card__body">
+                <div class="tags">
+                  <span class="tag tag--season">Year-round</span>
+                </div>
+                <h3>Footpath Species Log</h3>
+                <p class="ws-card__desc">
+                  Walk the footpath with a guide, photograph what you notice and write the story of why it mattered to
+                  you.
+                </p>
+                <ul class="ws-list ws-list--yes" role="list">
+                  <li><i data-lucide="check" aria-hidden="true"></i>IG-style walking photography along the footpath</li>
+                  <li><i data-lucide="check" aria-hidden="true"></i>Personal story notes for the digital twin log</li>
+                  <li><i data-lucide="check" aria-hidden="true"></i>Sightings stored with grid-blurred GPS only</li>
+                </ul>
+                <ul class="ws-list ws-list--no" role="list">
+                  <li class="ws-list__title">Strictly</li>
+                  <li><i data-lucide="ban" aria-hidden="true"></i>No mudflat entry</li>
+                  <li><i data-lucide="ban" aria-hidden="true"></i>No flash</li>
+                </ul>
+                <button class="btn btn--ocean btn--block" data-book="footpath">Try the mock booking</button>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. PROOF -->
+      <section class="section section--proof" id="proof">
+        <div class="container">
+          <header class="section-head">
+            <p class="eyebrow">Why it can work</p>
+            <h2>Proof of Concept, Regulatory Honesty &amp; Business Model</h2>
+            <p class="lede">What the field visit told us, what the law allows today, and how the money is meant to move.</p>
+          </header>
+
+          <article class="pilot reveal">
+            <div class="pilot__photos">
+              <figure>
+                <img
+                  src="assets/img/shell-shoreline-path.webp"
+                  alt="Oyster shells lining a shoreline path beside mangroves at Sha Kiu"
+                  width="750"
+                  height="1000"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </figure>
+              <figure>
+                <img
+                  src="assets/img/mudflat-poles.webp"
+                  alt="Oyster cultivation poles standing in the Deep Bay mudflat"
+                  width="750"
+                  height="1000"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </figure>
+              <figure>
+                <img
+                  src="assets/img/shell-pile-shore.webp"
+                  alt="Oyster shells heaped along the shore with boats beyond"
+                  width="750"
+                  height="1000"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </figure>
+            </div>
+            <div class="pilot__copy">
+              <span class="tag tag--ok"><i data-lucide="map-pin" aria-hidden="true"></i>Sha Kiu Pilot</span>
+              <h3>Grounded in a November 2026 field interview</h3>
+              <p>
+                We spoke with Linda, a second-generation oyster farmer at Chan Cheung Kee in Sha Kiu. Her account sets
+                both the opportunity and the limits of the pilot.
+              </p>
+              <ul class="findings" role="list">
+                <li>
+                  <i data-lucide="sun" aria-hidden="true"></i>
+                  <span><strong>A shorter season.</strong> Warming has cut the harvest from about six months to about three.</span>
+                </li>
+                <li>
+                  <i data-lucide="handshake" aria-hidden="true"></i>
+                  <span><strong>Open to a dual track.</strong> Traditional farming continues while small-group learning runs alongside it.</span>
+                </li>
+                <li>
+                  <i data-lucide="recycle" aria-hidden="true"></i>
+                  <span><strong>Shells already have a use.</strong> The family supplies shells to Hong Kong Wetland Park and to The Nature Conservancy (TNC).</span>
+                </li>
+                <li>
+                  <i data-lucide="scale" aria-hidden="true"></i>
+                  <span><strong>Clear legal limits.</strong> Working vessels cannot carry paying passengers, and the shed has no food licence.</span>
+                </li>
+              </ul>
+            </div>
+          </article>
+
+          <div class="block">
+            <div class="block__head">
+              <h3>Two-phase compliance plan</h3>
+              <p>Year 1 runs only on what is lawful now. Anything that needs a rule change is advocacy, kept out of the Year-1 numbers.</p>
+            </div>
+            <div class="table-wrap reveal" tabindex="0" role="region" aria-label="Two-phase compliance comparison">
+              <table class="compliance">
+                <thead>
+                  <tr>
+                    <th scope="col">Activity</th>
+                    <th scope="col">Phase 1 · Year 1<small>100% Onshore &amp; Compliant Now</small></th>
+                    <th scope="col">Phase 2 · Future Policy Sandbox Advocacy<small>Optional Upside, NOT in Year-1 break-even</small></th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <th scope="row">On the water</th>
+                    <td data-label="Phase 1 · Year 1 — compliant now">
+                      <p class="cell-flag cell-flag--no"><i data-lucide="ban" aria-hidden="true"></i>No passenger rides on Marine Department working vessels</p>
+                      <p>Oyster rafts are viewed and explained from shore.</p>
+                    </td>
+                    <td data-label="Phase 2 · Future advocacy — not in Year-1 break-even">
+                      <p class="cell-flag cell-flag--later"><i data-lucide="sailboat" aria-hidden="true"></i>Licensed raft visits</p>
+                      <p>Advocate a permit route for small-group visits on properly licensed passenger craft.</p>
+                    </td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Food</th>
+                    <td data-label="Phase 1 · Year 1 — compliant now">
+                      <p class="cell-flag cell-flag--no"><i data-lucide="ban" aria-hidden="true"></i>No unlicensed cooking at the shed (FEHD)</p>
+                      <p>Only compliant pre-packaged Golden and Dried Oysters are sold.</p>
+                    </td>
+                    <td data-label="Phase 2 · Future advocacy — not in Year-1 break-even">
+                      <p class="cell-flag cell-flag--later"><i data-lucide="cooking-pot" aria-hidden="true"></i>Farm tastings</p>
+                      <p>Advocate a food-licence pathway suited to coastal oyster sheds.</p>
+                    </td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Mudflats</th>
+                    <td data-label="Phase 1 · Year 1 — compliant now">
+                      <p class="cell-flag cell-flag--no"><i data-lucide="ban" aria-hidden="true"></i>No Schedule 6 mudflat entry</p>
+                      <p>Guests observe from the footpath only. Sightings are stored grid-blurred.</p>
+                    </td>
+                    <td data-label="Phase 2 · Future advocacy — not in Year-1 break-even">
+                      <p class="cell-flag cell-flag--later"><i data-lucide="footprints" aria-hidden="true"></i>Guided mudflat-edge learning</p>
+                      <p>Only if AFCD permits it, under the future Coastal Protection Park rules.</p>
+                    </td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Finance</th>
+                    <td data-label="Phase 1 · Year 1 — compliant now"><p>Year-1 break-even is planned on Phase 1 income alone.</p></td>
+                    <td data-label="Phase 2 · Future advocacy — not in Year-1 break-even"><p>Treated as optional upside. Excluded from the Year-1 break-even.</p></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="block">
+            <div class="block__head">
+              <h3>Three-Contract Revenue Model</h3>
+              <p>Three separate contracts replace a vague "all proceeds donated" promise, so each party can see what it is owed.</p>
+            </div>
+            <div class="model">
+              <ol class="contracts" role="list">
+                <li class="contract reveal">
+                  <span class="contract__no" aria-hidden="true">1</span>
+                  <div>
+                    <h4>Seat Fees</h4>
+                    <p>Guests pay the operating company per workshop seat. The split below is applied to every seat.</p>
+                  </div>
+                </li>
+                <li class="contract reveal" style="--d: 80ms">
+                  <span class="contract__no" aria-hidden="true">2</span>
+                  <div>
+                    <h4>Packaged Goods Commission</h4>
+                    <p>Hosts sell their own pre-packaged oyster products. The operating company earns a commission on sales it brings in.</p>
+                  </div>
+                </li>
+                <li class="contract reveal" style="--d: 160ms">
+                  <span class="contract__no" aria-hidden="true">3</span>
+                  <div>
+                    <h4>Verified Conservation Batch Grants</h4>
+                    <p>Conservation funding is paid per shell batch, and only once the batch record has been verified.</p>
+                  </div>
+                </li>
+              </ol>
+
+              <figure class="split" id="split">
+                <div class="split__head">
+                  <h4>Where each seat fee goes</h4>
+                  <span class="tag tag--demo">Illustrative Target — To Be Validated</span>
+                </div>
+                <div class="split__bar" role="img" aria-label="Illustrative split: 40% local host and materials, 25% verified conservation fund, 25% operations, guides and insurance, 10% digital twin and verification">
+                  <span class="split__seg split__seg--host" style="--w: 40%">40%</span>
+                  <span class="split__seg split__seg--fund" style="--w: 25%">25%</span>
+                  <span class="split__seg split__seg--ops" style="--w: 25%">25%</span>
+                  <span class="split__seg split__seg--twin" style="--w: 10%">10%</span>
+                </div>
+                <ul class="split__legend" role="list">
+                  <li><i style="background: #ffb300" aria-hidden="true"></i><b>40%</b><span>Local Host &amp; Materials</span></li>
+                  <li><i style="background: #5fd19a" aria-hidden="true"></i><b>25%</b><span>Verified Conservation Fund (EA)</span></li>
+                  <li><i style="background: #7cc8f5" aria-hidden="true"></i><b>25%</b><span>Ops, Guides &amp; Insurance</span></li>
+                  <li><i style="background: #7fe3ea" aria-hidden="true"></i><b>10%</b><span>Digital Twin &amp; Verification</span></li>
+                </ul>
+                <figcaption class="split__note">
+                  These percentages are a design target, not audited figures. Pricing and the final split will be set with hosts and partners.
+                </figcaption>
+              </figure>
+            </div>
+          </div>
+
+          <div class="block">
+            <div class="block__head">
+              <h3>Carrying capacity guardrails</h3>
+              <p>Small groups by design. <span class="tag tag--demo">Targets — To Be Validated</span></p>
+            </div>
+            <div class="guardrails">
+              <div class="guard reveal">
+                <i data-lucide="users" aria-hidden="true"></i>
+                <p class="guard__num">12–15</p>
+                <h4>Guests per group</h4>
+                <p>Target group size, small enough for one host and one guide to manage on shore.</p>
+              </div>
+              <div class="guard reveal" style="--d: 80ms">
+                <i data-lucide="calendar-check" aria-hidden="true"></i>
+                <p class="guard__num">2</p>
+                <h4>Groups per day, maximum</h4>
+                <p>Subject to AFCD and Coastal Protection Park rules.</p>
+              </div>
+              <div class="guard reveal" style="--d: 160ms">
+                <i data-lucide="cloud-lightning" aria-hidden="true"></i>
+                <p class="guard__num">T3+</p>
+                <h4>Auto-cancel</h4>
+                <p>Typhoon Signal No. 3 or above, or a Rainstorm Warning, cancels the session.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. STORIES + GSTC -->
+      <section class="section section--stories" id="stories">
+        <div class="container">
+          <header class="section-head">
+            <p class="eyebrow">Leave a trace, not a footprint</p>
+            <h2>Trail Story Submission Demo</h2>
+            <p class="lede">
+              Choose where you walked, attach a photo and write a few lines. See how your entry would wait for sign-off
+              before anyone else reads it.
+            </p>
+            <span class="tag tag--demo">Prototype Demo — nothing is uploaded or stored</span>
+          </header>
+
+          <div class="story">
+            <form class="story__form form reveal" id="story-form" novalidate>
+              <h3>Write your trail story</h3>
+              <div class="field">
+                <label for="story-zone">Footpath zone</label>
+                <select id="story-zone" name="zone" required>
+                  <option value="">Select a zone</option>
+                  <option>Tsim Bei Tsui footpath</option>
+                  <option>Deep Bay Road shoreline, Sha Kiu to Tsim Bei Tsui</option>
+                  <option>Sha Kiu onshore shed area</option>
+                </select>
+                <p class="field__error" id="story-zone-error" hidden>Please choose a zone.</p>
+              </div>
+              <div class="field">
+                <span class="label" id="story-photo-label">Photo</span>
+                <div class="file">
+                  <i data-lucide="image-plus" aria-hidden="true"></i>
+                  <span>
+                    <strong id="story-file-name">Attach a photo</strong>
+                    <small>Optional. It stays in this browser tab.</small>
+                  </span>
+                  <input type="file" id="story-photo" name="photo" accept="image/*" aria-labelledby="story-photo-label story-file-name" />
+                </div>
+              </div>
+              <div class="field">
+                <label for="story-text">Your short story</label>
+                <textarea id="story-text" name="story" maxlength="280" required placeholder="What did you notice, and why did it stay with you?"></textarea>
+                <span class="counter"><span id="story-count">0</span> / 280</span>
+                <p class="field__error" id="story-text-error" hidden>Please write a few words.</p>
+              </div>
+              <button class="btn btn--gold" type="submit"><i data-lucide="send" aria-hidden="true"></i>Submit for sign-off</button>
+            </form>
+
+            <div class="story__preview reveal" style="--d: 100ms" aria-live="polite">
+              <h3>How your entry is held</h3>
+              <div class="story__empty" id="story-empty">
+                <i data-lucide="pen-line" aria-hidden="true"></i>
+                <p>Your draft will appear here once you submit it.</p>
+              </div>
+              <article class="draft" id="draft" hidden>
+                <div class="draft__photo" id="draft-photo"></div>
+                <p class="draft__status">
+                  <i data-lucide="clock" aria-hidden="true"></i>
+                  <span>Submitted as AI Draft — Pending Academic &amp; Villager Sign-Off (Exact GPS Grid-Blurred)</span>
+                </p>
+                <div class="draft__meta">
+                  <span class="tag tag--season" id="draft-zone"></span>
+                  <span class="tag tag--season"><i data-lucide="locate-off" aria-hidden="true"></i>Location shown by grid cell only</span>
+                </div>
+                <blockquote id="draft-text"></blockquote>
+                <ul class="signoff" role="list">
+                  <li class="is-done"><i data-lucide="circle-check" aria-hidden="true"></i><span>AI draft created</span><span class="tag tag--ok">Done</span></li>
+                  <li class="is-wait"><i data-lucide="circle-dashed" aria-hidden="true"></i><span>Academic sign-off</span><span class="tag tag--pending">Pending</span></li>
+                  <li class="is-wait"><i data-lucide="circle-dashed" aria-hidden="true"></i><span>Villager sign-off</span><span class="tag tag--pending">Pending</span></li>
+                  <li class="is-wait"><i data-lucide="circle-dashed" aria-hidden="true"></i><span>Published to the digital twin log</span><span class="tag tag--no">Not yet</span></li>
+                </ul>
+                <button class="btn btn--line" type="button" id="draft-reset">Write another</button>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="gstc">
+        <div class="container">
+          <header class="section-head">
+            <p class="eyebrow">Measured against the standard</p>
+            <h2>GSTC <span class="nowrap">Four-Pillar</span> Alignment</h2>
+            <p class="lede">How the model answers each pillar of the Global Sustainable Tourism Council criteria.</p>
+          </header>
+
+          <div class="gstc">
+            <article class="pillar pillar--a reveal">
+              <span class="pillar__letter" aria-hidden="true">A</span>
+              <p class="pillar__kicker">Pillar A</p>
+              <h3>Sustainable Management</h3>
+              <ul role="list">
+                <li><i data-lucide="check" aria-hidden="true"></i>One operating company accountable for administration and compliance</li>
+                <li><i data-lucide="check" aria-hidden="true"></i>Two-phase plan that separates lawful operations from advocacy</li>
+                <li><i data-lucide="check" aria-hidden="true"></i>Group-size, daily and weather limits written into every booking</li>
+              </ul>
+            </article>
+            <article class="pillar pillar--b reveal" style="--d: 80ms">
+              <span class="pillar__letter" aria-hidden="true">B</span>
+              <p class="pillar__kicker">Pillar B</p>
+              <h3>Socio-Economic</h3>
+              <ul role="list">
+                <li><i data-lucide="check" aria-hidden="true"></i>The largest share of each seat goes to the local host</li>
+                <li><i data-lucide="check" aria-hidden="true"></i>Shell work brings income in the months without a harvest</li>
+                <li><i data-lucide="check" aria-hidden="true"></i>Hosts keep selling their own packaged products</li>
+              </ul>
+            </article>
+            <article class="pillar pillar--c reveal">
+              <span class="pillar__letter" aria-hidden="true">C</span>
+              <p class="pillar__kicker">Pillar C</p>
+              <h3>Cultural</h3>
+              <ul role="list">
+                <li><i data-lucide="check" aria-hidden="true"></i>Oyster-farming heritage told by the families who live it</li>
+                <li><i data-lucide="check" aria-hidden="true"></i>Villagers hold a veto over every published story</li>
+                <li><i data-lucide="check" aria-hidden="true"></i>Dual track: traditional farming is never displaced by visitors</li>
+              </ul>
+            </article>
+            <article class="pillar pillar--d reveal" style="--d: 80ms">
+              <span class="pillar__letter" aria-hidden="true">D</span>
+              <p class="pillar__kicker">Pillar D</p>
+              <h3>Environmental</h3>
+              <ul role="list">
+                <li><i data-lucide="check" aria-hidden="true"></i>No mudflat entry and no flash near wildlife</li>
+                <li><i data-lucide="check" aria-hidden="true"></i>Sighting locations stored grid-blurred, never as exact GPS</li>
+                <li><i data-lucide="check" aria-hidden="true"></i>Shells kept out of the sea and routed to verified reuse</li>
+              </ul>
+            </article>
+          </div>
+
+          <div class="block">
+            <div class="block__head">
+              <h3>Audit-Ready KPIs</h3>
+              <p>Each indicator has a named evidence source, so a third party can check it. <span class="tag tag--demo">Proposed — Targets To Be Validated</span></p>
+            </div>
+            <div class="table-wrap reveal" tabindex="0" role="region" aria-label="Proposed key performance indicators">
+              <table class="kpis">
+                <thead>
+                  <tr>
+                    <th scope="col">Indicator</th>
+                    <th scope="col">Evidence</th>
+                    <th scope="col">Pillar</th>
+                    <th scope="col">Target</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <th scope="row">Published logs with dual sign-off</th>
+                    <td>Sign-off record on each digital twin entry</td>
+                    <td>A</td>
+                    <td>100%</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Sessions within the group-size limit</th>
+                    <td>Booking register</td>
+                    <td>A</td>
+                    <td>100%</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Share of seat revenue paid to hosts</th>
+                    <td>Seat-fee contract and payout statements</td>
+                    <td>B</td>
+                    <td>40%</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Stories vetoed or amended by villagers</th>
+                    <td>Sign-off record</td>
+                    <td>C</td>
+                    <td>Reported</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Verified shell batches delivered</th>
+                    <td>Batch weight log and receiving partner confirmation</td>
+                    <td>D</td>
+                    <td>kg per quarter</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Restricted-zone entry incidents</th>
+                    <td>Guide incident log</td>
+                    <td>D</td>
+                    <td>0</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="block">
+            <div class="block__head">
+              <h3>Team Roles</h3>
+              <p>Who is responsible for what once a workshop is running.</p>
+            </div>
+            <div class="roles">
+              <div class="role reveal">
+                <i data-lucide="building-2" aria-hidden="true"></i>
+                <h4>Operating Management Company</h4>
+                <p>Bookings, insurance, weather calls, contracts and regulatory compliance.</p>
+              </div>
+              <div class="role reveal" style="--d: 60ms">
+                <i data-lucide="house" aria-hidden="true"></i>
+                <h4>Local Hosts</h4>
+                <p>Sha Kiu oyster families lead the workshops and hold the villager veto on stories.</p>
+              </div>
+              <div class="role reveal">
+                <i data-lucide="graduation-cap" aria-hidden="true"></i>
+                <h4>Academic Verifiers</h4>
+                <p>Check species and ecological claims in every draft before it is published.</p>
+              </div>
+              <div class="role reveal" style="--d: 60ms">
+                <i data-lucide="heart-handshake" aria-hidden="true"></i>
+                <h4>Conservation Partners</h4>
+                <p>Receive verified shell batches and confirm how they were used.</p>
+              </div>
+              <div class="role reveal" style="--d: 120ms">
+                <i data-lucide="bot" aria-hidden="true"></i>
+                <h4>Digital Twin Steward</h4>
+                <p>Maintains the log, the AI drafting step and the grid-blurring of locations.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="closing">
+        <img
+          class="closing__bg"
+          src="assets/img/deep-bay-golden-hour.webp"
+          alt=""
+          width="750"
+          height="1000"
+          loading="lazy"
+          decoding="async"
+        />
+        <div class="container">
+          <p class="slogan">Your Story Created Here is Your Relationship To This Place</p>
+          <p class="sub">Start on shore. Come back each season.</p>
+          <a class="btn btn--gold" href="#workshops">View Year-1 Workshops</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer__grid">
+          <div>
+            <a class="wordmark" href="#top"><span class="wordmark__dot" aria-hidden="true"></span>COASTCRAFT</a>
+            <p>
+              Prototype website by Team CoastCraft for the EMAHK Sustainable Tourism for Tomorrow — Tsim Bei Tsui
+              Challenge.
+            </p>
+            <p>
+              The live log, the booking form and the story submission are front-end demonstrations. No booking is made,
+              no payment is taken and no data leaves your browser. No AI model or social media feed is connected.
+            </p>
+            <p>Field photographs were taken by the team at Deep Bay in November 2026.</p>
+          </div>
+          <div>
+            <h2>Sources</h2>
+            <ul class="sources" role="list">
+              <li>
+                AFCD, Proposed Coastal Protection Park at Tsim Bei Tsui, Lau Fau Shan and Pak Nai:
+                <a
+                  href="https://www.afcd.gov.hk/english/conservation/con_mar/con_mar_cpp/con_mar_cpp.html"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >afcd.gov.hk/english/conservation/con_mar/con_mar_cpp/con_mar_cpp.html</a
+                >
+              </li>
+              <li>
+                AFCD, Mai Po Inner Deep Bay Ramsar Site, Enforcement (Schedule 6 restricted area):
+                <a
+                  href="https://www.afcd.gov.hk/english/conservation/con_wet/con_wet_look/con_wet_look_enf/con_wet_look_enf.html"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >afcd.gov.hk/english/conservation/con_wet/con_wet_look/con_wet_look_enf/con_wet_look_enf.html</a
+                >
+              </li>
+              <li>
+                Global Sustainable Tourism Council, GSTC Destination Criteria v2.0:
+                <a
+                  href="https://www.gstc.org/wp-content/uploads/GSTC-Destination-Criteria-v2.0.pdf"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >gstc.org/wp-content/uploads/GSTC-Destination-Criteria-v2.0.pdf</a
+                >
+              </li>
+              <li>EMAHK TBT Challenge, Briefing to Teams, 6 November 2026 (10.7 km coastline figure).</li>
+              <li>Team field interview with Linda, Chan Cheung Kee, Sha Kiu, November 2026.</li>
+              <li>
+                Map data © OpenStreetMap contributors (ODbL):
+                <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer"
+                  >openstreetmap.org/copyright</a
+                >. Base map tiles by OpenFreeMap.
+              </li>
+            </ul>
+          </div>
+        </div>
+        <p class="footer__base">
+          Stewardship in this project means psychological ownership of a place, not legal title to land. Revenue split
+          and capacity figures are illustrative targets to be validated.
+        </p>
+      </div>
+    </footer>
+
+    <!-- Mock booking dialog -->
+    <dialog id="booking" aria-labelledby="booking-title">
+      <div class="dialog__head">
+        <div>
+          <h2 id="booking-title">Mock booking</h2>
+          <p id="booking-sub">Year-1 onshore workshop</p>
+        </div>
+        <button class="dialog__close" type="button" id="booking-close" aria-label="Close booking dialog">
+          <i data-lucide="x" aria-hidden="true"></i>
+        </button>
+      </div>
+      <div class="dialog__body">
+        <form class="form" id="booking-form" novalidate>
+          <span class="tag tag--demo">Prototype Demo — no seat is reserved, no payment taken</span>
+          <div class="field">
+            <label for="bk-workshop">Workshop</label>
+            <select id="bk-workshop" name="workshop" required>
+              <option value="oyster">Onshore Oyster Morning</option>
+              <option value="shell">Oyster Shell Circularity</option>
+              <option value="footpath">Footpath Species Log</option>
+            </select>
+            <p class="field__hint" id="bk-season"></p>
+          </div>
+          <div class="form__row">
+            <div class="field">
+              <label for="bk-date">Preferred date</label>
+              <input type="date" id="bk-date" name="date" required />
+              <p class="field__error" id="bk-date-error" hidden>Please pick a date.</p>
+            </div>
+            <div class="field">
+              <label for="bk-guests">Guests</label>
+              <input type="number" id="bk-guests" name="guests" min="1" max="15" value="2" inputmode="numeric" required />
+              <p class="field__hint">Up to 15 per group (target, to be validated).</p>
+              <p class="field__error" id="bk-guests-error" hidden>Enter a number from 1 to 15.</p>
+            </div>
+          </div>
+          <div class="field">
+            <label for="bk-name">Name</label>
+            <input type="text" id="bk-name" name="name" autocomplete="name" required />
+            <p class="field__error" id="bk-name-error" hidden>Please enter a name.</p>
+          </div>
+          <label class="check">
+            <input type="checkbox" id="bk-rules" required />
+            <span>
+              I understand this workshop stays on shore, and that it is cancelled under Typhoon Signal No. 3 or above or
+              a Rainstorm Warning.
+            </span>
+          </label>
+          <p class="field__error" id="bk-rules-error" hidden>Please confirm the onshore and weather rules.</p>
+          <button class="btn btn--gold btn--block" type="submit">Confirm mock booking</button>
+        </form>
+
+        <div class="confirm" id="booking-confirm" hidden>
+          <i class="confirm__icon" data-lucide="badge-check" aria-hidden="true"></i>
+          <h3>Mock booking recorded</h3>
+          <dl class="summary">
+            <div><dt>Workshop</dt><dd id="sum-workshop"></dd></div>
+            <div><dt>Date</dt><dd id="sum-date"></dd></div>
+            <div><dt>Guests</dt><dd id="sum-guests"></dd></div>
+            <div><dt>Name</dt><dd id="sum-name"></dd></div>
+          </dl>
+          <p class="note">
+            <i data-lucide="info" aria-hidden="true"></i>
+            <span>This is a prototype. Nothing was sent, no seat is held and no payment was taken.</span>
+          </p>
+          <button class="btn btn--line" type="button" id="booking-done">Close</button>
+        </div>
+      </div>
+    </dialog>
+
+    <script src="https://unpkg.com/lucide@1.84.0/dist/umd/lucide.min.js" defer></script>
+    <script src="https://unpkg.com/maplibre-gl@5.24.1/dist/maplibre-gl.js" defer></script>
+    <script src="assets/js/zones-data.js" defer></script>
+    <script src="assets/js/main.js" defer></script>
+    <script src="assets/js/map.js" defer></script>
+  </body>
+</html>
