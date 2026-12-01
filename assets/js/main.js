@@ -53,6 +53,18 @@
         'Walk with a guide, photograph what you notice and add a personal story note. Sightings are stored grid-blurred.',
       rules: ['No mudflat entry', 'No flash', 'Grid-blurred GPS only'],
       lngLat: [114.0101, 22.48588]
+    },
+    {
+      id: 'craft',
+      no: 4,
+      title: 'Mother-of-Pearl Inlay Craft',
+      zone: 'Zone 2 · Sha Kiu Pilot',
+      place: 'Shaded onshore craft table, Sha Kiu (location To Be Validated)',
+      season: 'Year-round',
+      summary:
+        'Learn the heritage craft of mother-of-pearl inlay and make a small keepsake from pre-cleaned, verified shell pieces. Craft partner and material source are To Be Validated.',
+      rules: ['No shell collecting on the mudflat', 'No boats'],
+      noPin: true
     }
   ];
 
@@ -231,6 +243,7 @@
 
   if (pinList) {
     WORKSHOPS.forEach(function (w) {
+      if (w.noPin) return;
       var b = el('button', 'pin-btn');
       b.type = 'button';
       b.setAttribute('data-pin', w.id);

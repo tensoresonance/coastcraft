@@ -221,6 +221,7 @@
 
   function addPins() {
     app.workshops.forEach(function (w) {
+      if (w.noPin) return;
       var wrap = document.createElement('div');
       wrap.className = 'pin-wrap';
       var btn = document.createElement('button');

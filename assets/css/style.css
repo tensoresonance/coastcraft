@@ -1446,8 +1446,8 @@ fieldset.panel-card {
 /* ---------- Workshops ---------- */
 .workshops {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: clamp(var(--space-5), 2.4vw, var(--space-8));
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: clamp(var(--space-4), 1.8vw, var(--space-6));
   align-items: stretch;
 }
 
@@ -1561,10 +1561,22 @@ fieldset.panel-card {
   gap: var(--space-2);
 }
 
+@media (max-width: 1180px) {
+  .workshops {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
 @media (max-width: 1040px) {
   .workshops {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 720px) {
+  .workshops {
     grid-template-columns: 1fr;
-    max-width: 720px;
+    max-width: 520px;
     margin-inline: auto;
   }
 
@@ -2867,3 +2879,10 @@ dialog[open] {
 @keyframes gate-shake { 25% { transform: translateX(-6px); } 75% { transform: translateX(6px); } }
 @media (prefers-reduced-motion: reduce) { .gate.is-shake .gate__card { animation: none; } }
 .gate__noscript { position: fixed; inset: auto 0 0 0; z-index: 1001; padding: var(--space-4); text-align: center; background: var(--navy); color: var(--white); }
+
+.ws-card__note {
+  font-size: var(--text-xs);
+  color: var(--color-text-muted);
+  padding-top: var(--space-2);
+  border-top: 1px dashed var(--color-border);
+}

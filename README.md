@@ -13,7 +13,7 @@ Live site (GitHub Pages): https://tensoresonance.github.io/coastcraft/
 1. **Hero** — challenge badge, title, progression line, slogan and two calls to action.
 2. **Interactive Eco-Digital Twin Map** — Deep Bay map with three toggleable zones, three workshop pins and a floating "Live Digital Twin Log" widget (prototype demo data).
 3. **5-Step Verified Impact Journey** — with the governance rule on AI drafts and the villager and academic veto.
-4. **Three Lawful Year-1 Onshore Workshops** — cards plus a mock booking dialog.
+4. **Four Lawful Year-1 Onshore Workshops** — cards plus a mock booking dialog. The fourth (Mother-of-Pearl Inlay Craft) has no map pin; its craft partner, material source and any heritage listing are To Be Validated.
 5. **Proof of Concept, Regulatory Honesty and Business Model** — Sha Kiu pilot, two-phase compliance table, three-contract revenue model, illustrative split bar and capacity guardrails.
 6. **Trail Story Submission Demo and GSTC Alignment** — mock story form, four-pillar matrix, audit-ready KPIs and team roles.
 
