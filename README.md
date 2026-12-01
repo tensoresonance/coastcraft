@@ -23,11 +23,12 @@ Live site (GitHub Pages): https://tensoresonance.github.io/coastcraft/
 index.html              Page markup and copy
 assets/css/base.css     Reset and element defaults
 assets/css/style.css    Design tokens, layout and components
+assets/js/gate.js       Access-code screen shown before the page
 assets/js/main.js       Navigation, reveal, twin log, booking dialog, story form
 assets/js/map.js        MapLibre map, zone layers, toggles and pins
 assets/js/zones-data.js Indicative zone geometry (GeoJSON)
 assets/img/*.webp       Web-optimised copies of the field photos
-*.JPG, image/           Original field photos (unchanged)
+image/*.JPG             Original field photos (unchanged, not loaded by the page)
 .nojekyll               Serve files as-is on GitHub Pages
 ```
 
@@ -36,6 +37,10 @@ No build step and no backend. Open `index.html` through any static server, for e
 ```
 python3 -m http.server 8000
 ```
+
+## Access code
+
+The page opens behind a simple access screen (team preview). This is a client-side screen only, not real security: GitHub Pages is a static host and this repository is public, so the files and photos can still be reached directly. The code is asked again on every page load because nothing is stored in the browser.
 
 ## Prototype honesty
 

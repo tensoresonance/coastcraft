@@ -34,11 +34,25 @@
     <link rel="stylesheet" href="assets/css/base.css" />
     <link rel="stylesheet" href="assets/css/style.css" />
     <script>
-      document.documentElement.classList.add('js');
+      document.documentElement.classList.add('js', 'is-locked');
     </script>
   </head>
 
   <body>
+    <div class="gate" id="gate" role="dialog" aria-modal="true" aria-labelledby="gate-title">
+      <div class="gate__sun" aria-hidden="true"></div>
+      <form class="gate__card" id="gate-form" autocomplete="off" novalidate>
+        <p class="gate__brand"><span class="gate__dot" aria-hidden="true"></span>COASTCRAFT</p>
+        <h1 class="gate__title" id="gate-title">Team preview</h1>
+        <p class="gate__lead">This prototype is shared with the competition team and judges. Enter the access code to continue.</p>
+        <label class="gate__label" for="gate-input">Access code</label>
+        <input class="gate__input" id="gate-input" name="code" type="password" required autofocus aria-describedby="gate-error" />
+        <p class="gate__error" id="gate-error" role="alert" hidden>That code is not correct. Please try again.</p>
+        <button class="btn btn--gold btn--block" type="submit">Enter site</button>
+        <p class="gate__note">Your Story Created Here is Your Relationship To This Place</p>
+      </form>
+    </div>
+    <noscript><p class="gate__noscript">Please enable JavaScript to view this prototype.</p></noscript>
     <a class="skip-link" href="#main">Skip to content</a>
 
     <header class="site-header" id="site-header">
@@ -1105,6 +1119,7 @@
 
     <script src="https://unpkg.com/lucide@1.84.0/dist/umd/lucide.min.js" defer></script>
     <script src="https://unpkg.com/maplibre-gl@5.24.1/dist/maplibre-gl.js" defer></script>
+    <script src="assets/js/gate.js"></script>
     <script src="assets/js/zones-data.js" defer></script>
     <script src="assets/js/main.js" defer></script>
     <script src="assets/js/map.js" defer></script>
